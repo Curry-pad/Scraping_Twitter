@@ -109,6 +109,7 @@ def Get_XClientTransactionId(
   return {
     "url" : url,
     "method" : method,
+    "ondemand_file_url" : ondemand_file_url,
     "created_XCTI" : transaction_id
   }
 
