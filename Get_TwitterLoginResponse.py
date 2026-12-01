@@ -62,7 +62,7 @@ def Get_TwitterLoginResponse(
   
   #htmlをレスポンスとして返却
   return {
-    #"ondemand_urls" : ondemand_urls
+      "ondemand_urls" : ondemand_urls,
       "html" : html
   }
 
