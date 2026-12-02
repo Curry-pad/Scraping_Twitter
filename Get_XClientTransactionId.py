@@ -99,10 +99,12 @@ def Get_XClientTransactionId(
 
   except Exception as e:
     print("=== エラー詳細 ===")
-    traceback.print_exc()
+    error_detail = traceback.format_exc()
+    print(error_detail)
+
     raise HTTPException(
-        status_code=500,
-        detail=f"{type(e).__name__}: {e}",
+      status_code=500,
+      detail=error_detail
     )
   
   #XCTIをレスポンスとして返却
