@@ -122,6 +122,13 @@ def find_new_style_js(html):
     print("新形式　オンデマンドURL☟")
     print(ondemand_urls)
 
+    if not ondemand_urls:
+        print("========== HTML先頭 ==========")
+        print(html[:3000])
+        raise ValueError(
+            "新形式オンデマンドURLが1件も見つかりませんでした"
+        )
+
     #配列の一番最初の要素を取得して返却
     return ondemand_urls[0]
 
