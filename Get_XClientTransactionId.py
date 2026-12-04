@@ -104,7 +104,7 @@ def Get_XClientTransactionId(
 
     raise HTTPException(
       status_code=500,
-      detail=error_detail
+      detail=str(e)
     )
   
   #XCTIをレスポンスとして返却
