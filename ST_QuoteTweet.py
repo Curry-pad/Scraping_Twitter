@@ -10,7 +10,7 @@ def QuoteTweet(
   
   query = "quoted_tweet_id:" + target_tweet_id
 
-  jsonData = SearchTimeLine(
+  jsonData = ST_SearchTimeLine.SearchTimeLine(
     twitter_domain,ct0,auth_token,query,cursor,max_count,T_L_Param
   )
   
