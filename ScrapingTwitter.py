@@ -72,10 +72,10 @@ def read_item(
 
 @app.get("/QuoteTweet")
 def read_item(
-    twitter_domain,ct0,auth_token,query,cursor,max_count,T_L_Param
+    twitter_domain,ct0,auth_token,target_tweet_id,cursor,max_count,T_L_Param
 ):
     return ST_QuoteTweet.QuoteTweet(
-        twitter_domain,ct0,auth_token,query,cursor,max_count,T_L_Param
+        twitter_domain,ct0,auth_token,target_tweet_id,cursor,max_count,T_L_Param
     )
 
 @app.get("/UsersLookup")
