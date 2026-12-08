@@ -24,7 +24,7 @@ def UserByRestId(
     'Authorization': 'Bearer AAAAAAAAAAAAAAAAAAAAANRILgAAAAAAnNwIzUejRCOuH5E6I8xnZz4puTs%3D1Zv7ttfk8LF81IUq16cHjhLTvJu4FA33AGWWjCpTnA',
     "method": "GET",
     "authority": "api." + twitter_domain,
-    "path": "/graphql/" + query_id + "/UserByRestId?variables=%7B%22userId%22%3A%22" + target_user_id + "%22%7D&" + features,
+    "path": "/graphql/" + query_id + "/UserByRestId?" + variables + "&" + features,
     "scheme": "https",
     "content-type": "application/json",
     "accept": "*/*",
