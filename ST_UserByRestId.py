@@ -1,5 +1,5 @@
 def UserByRestId(
-  twitter_domain,ct0,auth_token,query_id,features,guest_id,user_agent,target_user_id
+  twitter_domain,ct0,auth_token,query_id,variables,features,guest_id,user_agent,target_user_id
 ):
   
   #import requests
@@ -9,7 +9,7 @@ def UserByRestId(
   import Get_XClientTransactionId
   import Get_XXpForwarded
   
-  url = "https://api." + twitter_domain + "/graphql/" + query_id + "/UserByRestId?variables=%7B%22userId%22%3A%22" + target_user_id + "%22%7D&" + features
+  url = "https://api." + twitter_domain + "/graphql/" + query_id + "/UserByRestId?" + variables + "&" + features
 
   #XCTIを生成する。これがうまくいけば、引数のXCTIは不要になる
   xcti_res = Get_XClientTransactionId.Get_XClientTransactionId(
