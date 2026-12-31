@@ -7,7 +7,6 @@ def Following(
   import CommonFunction
   import Get_XClientTransactionId
   import Get_XXpForwarded
-  import CommonFunction
 
   query_id = '28TzLNUpOoduwH1w8n3vlw'
   query_parameter = CommonFunction.CreateQueryParameter_FollowingOrFollowers(query_id,target_user_id,cursor)
