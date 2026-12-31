@@ -8,7 +8,7 @@ def Following(
   import Get_XClientTransactionId
   import Get_XXpForwarded
 
-  query_id = 'C1qZ6bs-L3oc_TKSZyxkXQ'
+  query_id = '28TzLNUpOoduwH1w8n3vlw'
 
   #カーソルが送られなかった場合
   if cursor == 'undefined':
